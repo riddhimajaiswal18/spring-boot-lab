@@ -1,6 +1,6 @@
 # DevConnect Lab 01
 
-Riddhima Jiaswal
+Riddhima Jaiswal
 25BCS10115
 2029 Group A
 
