@@ -1,8 +1,8 @@
 # DevConnect Lab 01
 
-Ariyan Pradhan
+Riddhima Jiaswal
 25BCS10115
-2029 Group C
+2029 Group A
 
 Developer and Project APIs for the DevConnect lab. Controllers accept and return DTOs. Services map those DTOs to JPA entities and save them in PostgreSQL.
 
